@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Auckland Lidar Viewer</title>
+
+  <link rel="stylesheet" href="https://js.arcgis.com/4.34/esri/themes/dark/main.css" />
+  <script src="https://js.arcgis.com/4.34/"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div id="viewDiv"></div>
+  <div id="paneDiv" class="esri-widget">
+    <h2>Visualize point cloud using:</h2>
+    <input type="radio" name="renderer" value="RGB" id="RGB" checked /><label for="RGB"> Original point cloud scan color (Point Cloud RGB Renderer)</label><br />
+    <input type="radio" name="renderer" value="CLASS_CODE" id="CLASS_CODE" /><label for="CLASS_CODE"> LAS classification (Point Cloud Unique Values Renderer)</label><br />
+    <input type="radio" name="renderer" value="ELEVATION" id="ELEVATION" /><label for="ELEVATION"> Elevation mapped on a continuous color scheme (Point
+      Cloud Stretch Renderer)</label><br />
+    <input type="radio" name="renderer" value="INTENSITY" id="INTENSITY" /><label for="INTENSITY"> A classification based on intensity values (Point Cloud
+      Stretch Renderer)</label><br />
+  </div>
+  <script src="main.js"></script>
+</body>
+
+</html>

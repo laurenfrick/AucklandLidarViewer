@@ -1,0 +1,22 @@
+html,
+body,
+#viewDiv {
+  padding: 0;
+  margin: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#paneDiv {
+  padding: 12px;
+  background-color: black;
+}
+
+#paneDiv h2 {
+  padding: 0 20px;
+  margin: 20px 0;
+}
+
+.esri-elevation-profile.esri-component.esri-widget--panel {
+  width: 350px !important;
+}
