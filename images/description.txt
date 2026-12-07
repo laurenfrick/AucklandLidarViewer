@@ -1,0 +1,1 @@
+screenshot.png is a static capture of the initial state of the Auckland Lidar Viewer app. It shows a 3D depiction of the City of Auckland, New Zealand in profile with many points symbolized in RGB color from 2012 imagery, forming an overall impression of the terrain and built landscape of the city.
